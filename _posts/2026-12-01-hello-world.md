@@ -36,7 +36,7 @@ Networking & Surveillance Technician | CodeCloud Ltd
 
 Gained hands-on experience in network installation, configuration and maintenance, alongside the deployment of surveillance systems and access control solutions. This role gave me a deeper appreciation of network infrastructure, connectivity and physical security.
 
-Computer Studies Tutor & Chess Coach
+Computer Studies Tutor & Chess Coach | 
 
 Developed my communication, problem-solving and mentoring skills while teaching computer studies and web development. Helping others understand technical concepts has also strengthened my own understanding and ability to approach problems from different perspectives.
 
