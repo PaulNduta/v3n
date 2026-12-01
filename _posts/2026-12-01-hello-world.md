@@ -43,15 +43,15 @@ Developed my communication, problem-solving and mentoring skills while teaching 
 ## What I'm Exploring
 I'm continuously developing my technical skills through practical projects, independent research and hands-on experimentation. My current areas of interest include:
 
-  -Cybersecurity & Ethical Hacking: Understanding vulnerabilities, security testing methodologies and defensive security practices.
+  - Cybersecurity & Ethical Hacking: Understanding vulnerabilities, security testing methodologies and defensive security practices.
 
-  -Digital Forensics: Exploring incident investigation, evidence collection, data recovery and forensic analysis.
+  - Digital Forensics: Exploring incident investigation, evidence collection, data recovery and forensic analysis.
 
-  -Network Security: Understanding network infrastructure, monitoring, traffic analysis and security controls.
+  - Network Security: Understanding network infrastructure, monitoring, traffic analysis and security controls.
 
-  -Security Operations: Exploring security monitoring, threat detection, log analysis and incident response.
+  - Security Operations: Exploring security monitoring, threat detection, log analysis and incident response.
 
-  -IT Automation: Developing scripts and practical tools that simplify IT administration and eliminate repetitive tasks.
+  - IT Automation: Developing scripts and practical tools that simplify IT administration and eliminate repetitive tasks.
 
 ## Inside My Technical Lab
 This portfolio is more than a collection of projects. It's a record of my learning, experimentation and technical growth.
@@ -60,13 +60,13 @@ Here, I document the things I build, the challenges I encounter and the solution
 
 You'll find:
 
-  -Technical Writeups: Step-by-step breakdowns of networking experiments, security research, vulnerability analysis, data recovery and digital forensics.
+  - Technical Writeups: Step-by-step breakdowns of networking experiments, security research, vulnerability analysis, data recovery and digital forensics.
 
-  -Projects & Case Studies: Practical demonstrations of my work, including my IT Helpdesk Ticketing System and Equipment Checkout App, with insights into the development process, technical decisions and lessons learned.
+  - Projects & Case Studies: Practical demonstrations of my work, including my IT Helpdesk Ticketing System and Equipment Checkout App, with insights into the development process, technical decisions and lessons learned.
 
-  -Scripts & Automation: Small tools, scripts and workflows designed to make everyday IT operations more efficient.
+  - Scripts & Automation: Small tools, scripts and workflows designed to make everyday IT operations more efficient.
 
-  -Cybersecurity Labs: Controlled experiments exploring vulnerabilities, security tools, attack techniques and defensive strategies.
+  - Cybersecurity Labs: Controlled experiments exploring vulnerabilities, security tools, attack techniques and defensive strategies.
 
 I believe that documenting the learning process is just as important as completing the project itself. It creates room for reflection, continuous improvement and knowledge sharing.
 
@@ -75,9 +75,9 @@ I'm always interested in connecting with IT professionals, cybersecurity enthusi
 
 Whether you'd like to discuss cybersecurity, collaborate on a project, share technical insights or explore potential opportunities, I'd be happy to connect.
 
-  -Email: paulnduta52@gmail.com
+  - Email: paulnduta52@gmail.com
 
-  -GitHub: github.com/paulnduta
+  - GitHub: github.com/paulnduta
 
 Curious by nature. Hands-on by practice. Always learning.
 
