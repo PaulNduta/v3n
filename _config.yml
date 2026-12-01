@@ -1,10 +1,12 @@
 # ── Site ──────────────────────────────────────────────
-title: "PaulNduta"
+title: "Paul Nduta"
 name: "Paul Nduta"
 email: paulnduta52@gmail.com
-description: "Cyber Security & Forensics Analyst | Network Technician | ICT Help Desk Technician"
+description: "ICT Support & Cybersecurity | Networking | Security Labs"
+url: "https://paulnduta.github.io"
+baseurl: "/v3n"
 github_username: paulnduta
-locale: "en-US"
+locale: "en-KE"
 search: true
 
 # ── Build ─────────────────────────────────────────────
@@ -18,6 +20,11 @@ timezone: Africa/Nairobi
 include:
   - _pages
 
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
@@ -27,14 +34,13 @@ plugins:
   - jemoji
   - jekyll-include-cache
 
-# NOTE: the colour scheme is a custom one defined in assets/css/main.scss,
-# so no `minimal_mistakes_skin` is set here.
+# NOTE: the colour scheme is a custom one defined in assets/css/main.scss.
 
 # ── Author sidebar ────────────────────────────────────
 author:
-  name   : "Paul Nduta"
-  avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Cyber Security & Forensics Analyst | Network Technician | ICT Help Desk Technician"
+  name: "Paul Nduta"
+  avatar: "/assets/images/bio-photo.jpg"
+  bio: "ICT Support & Cybersecurity | Networking | Security Labs"
   location: "Kenya"
   links:
     - label: "Email"
@@ -43,9 +49,6 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/paulnduta"
-    # - label: "LinkedIn"
-    #   icon: "fab fa-fw fa-linkedin"
-    #   url: "https://www.linkedin.com/in/your-handle"
 
 footer:
   links:
@@ -76,6 +79,13 @@ defaults:
     values:
       layout: single
       author_profile: true
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: single
+      author_profile: true
+      share: false
 
 category_archive:
   type: liquid

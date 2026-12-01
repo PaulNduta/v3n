@@ -68,15 +68,6 @@ h1, h2, h3, h4, h5, h6,
 .author__bio { color: $muted-text-color; font-size: 0.8rem; }
 .author__urls-wrapper .btn { font-family: $monospace; }
 .author__urls a { color: $text-color; &:hover { color: $accent; } }
-.sidebar .author__content::after {
-  content: "status: online ●";
-  display: block;
-  margin-top: 0.8rem;
-  font-family: $monospace;
-  font-size: 0.7rem;
-  color: $accent;
-  opacity: 0.85;
-}
 
 // ── Buttons ──
 .btn {
@@ -207,4 +198,64 @@ blockquote { border-left: 3px solid $accent-2; color: $muted-text-color; }
   html { scroll-behavior: auto; }
   .terminal .cursor, .page__hero--overlay .page__title::after { animation: none; }
   .btn, .project-card, .archive__item { transition: none; }
+}
+
+// ── Version 2 refinements ──
+.home-intro {
+  max-width: 780px;
+  margin: 1.6rem auto 1rem;
+  color: $text-color;
+  font-size: 1.02rem;
+  line-height: 1.85;
+  text-align: center;
+}
+.home-actions, .home-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 1.2rem auto 2.4rem;
+}
+.home-more { margin: 0.5rem auto 2rem; }
+.terminal--hero { max-width: 820px; margin-top: 1.2rem; }
+.terminal__identity { color: #fff !important; font-weight: 700; }
+.project-card--link {
+  display: block;
+  color: inherit !important;
+  text-decoration: none !important;
+  min-height: 100%;
+  &:hover, &:focus {
+    color: inherit !important;
+    border-color: rgba($accent, 0.7);
+  }
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 4px;
+  }
+  h3 { color: #f2f7fa; }
+  .card-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: $accent;
+    font-family: $monospace;
+    font-size: 0.78rem;
+  }
+}
+.page__content a:not(.btn):focus-visible,
+.greedy-nav a:focus-visible,
+.author__urls a:focus-visible {
+  outline: 2px solid $accent;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.page__content { line-height: 1.8; }
+.page__content h2 { margin-top: 2.3em; }
+.page__content li { margin-bottom: 0.35em; }
+
+@media (max-width: 600px) {
+  .terminal { margin: 1.2rem 0; font-size: 0.76rem; }
+  .terminal__body { padding: 0.9rem; overflow-wrap: anywhere; }
+  .home-intro { text-align: left; font-size: 0.96rem; }
+  .home-actions .btn { flex: 1 1 100%; text-align: center; }
+  .project-grid { grid-template-columns: 1fr; }
 }

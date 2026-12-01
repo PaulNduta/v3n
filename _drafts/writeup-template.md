@@ -1,29 +1,37 @@
 ---
 title: "Writeup title"
-date: 2026-12-01
+date: YYYY-MM-DD
 categories:
   - writeups
 tags:
+  - ict-support
   - networking
-  - forensics
-excerpt: "One-line summary shown in listings."
+excerpt: "A concise summary of the practical work and what the reader will learn."
 ---
 
 ## Overview
 
-What this is about and why it matters.
+Describe the problem, objective and scope. State whether this is a completed implementation, a lab exercise or an exploration.
 
 ## Environment
 
-- Tools:
-- Setup:
+- Operating system / platform:
+- Tools and versions:
+- Lab setup:
+- Constraints:
 
-## Steps
+## Method
 
-```bash
-# commands go here
-```
+Describe the steps taken. Include only commands and procedures actually used.
 
 ## Findings
 
-## Takeaways
+Record observations and evidence. Separate confirmed results from assumptions.
+
+## Challenges and limitations
+
+Explain what did not work, what could not be tested and why.
+
+## Lessons and next steps
+
+Summarise what you learned and what you would investigate next.

@@ -1,86 +1,59 @@
 ---
-title: "Hello, World"
+title: "Bridging IT Support, Networking and Cybersecurity"
 date: 2026-12-01
 categories:
   - writeups
 tags:
-  - intro
+  - introduction
   - networking
-  - security
-  - automation
-excerpt: "Who I am, what I've been working on, and what you'll find on this site."
+  - cybersecurity
+  - ict-support
+excerpt: "An introduction to my technical background, current interests and the work documented in this portfolio."
 toc: false
 ---
 
 ```bash
 $ whoami
-paul@v3nom
+paul@v3n
 ```
-## Bridging IT Support, Networking and Cybersecurity 
 
-I'm Paul Nduta, an aspiring cybersecurity professional and IT enthusiast currently pursuing my studies at Zetech University (2027). My journey in technology began with hands-on IT support, networking and systems administration, where I developed a strong interest in understanding how systems work, how they can fail, and, more importantly, how they can be secured.
+## My starting point
 
-I'm particularly interested in cybersecurity, digital forensics, network security and security operations. I enjoy taking a practical, hands-on approach to learning, whether that's troubleshooting a network, investigating system vulnerabilities, automating repetitive tasks or experimenting with security tools in a controlled lab environment.
+I'm Paul Nduta, an ICT and cybersecurity student pursuing **Cyber Security & Forensics at Zetech University (2027)**. My journey in technology began with hands-on IT support, networking and systems administration. Those experiences built my interest in understanding how systems work, how they fail and how they can be made more reliable and secure.
 
-Rather than learning technology from theory alone, I believe in getting my hands dirty, breaking things (responsibly), figuring out what went wrong and documenting what I've learned.
+I'm particularly interested in cybersecurity, digital forensics, network security and security operations. I learn best by working through practical problems: troubleshooting infrastructure, testing applications in controlled environments, exploring security tools and documenting what I discover.
 
-## My Journey in Technology
+## Experience across IT
 
-My experience across different areas of IT has given me a practical understanding of the technology that organisations rely on every day.
+### IT Support Attachee — St Paul's University
 
-IT Support Attachee | xyz
+Worked on day-to-day IT operations, including network troubleshooting, helpdesk processes and automation, Active Directory administration and general systems support. This experience strengthened my understanding of the operational foundations that organisations depend on.
 
-Worked on day-to-day IT operations, including network troubleshooting, helpdesk automation, Active Directory administration and general systems support. This experience strengthened my problem-solving skills and taught me the importance of reliable, secure and well-maintained IT infrastructure.
+### Networking & Surveillance Technician — CodeCloud Ltd
 
-Networking & Surveillance Technician | CodeCloud Ltd
+Gained practical experience in network installation, configuration and maintenance, alongside surveillance and access-control system installations. This work helped me understand the relationship between network infrastructure, connectivity and physical security.
 
-Gained hands-on experience in network installation, configuration and maintenance, alongside the deployment of surveillance systems and access control solutions. This role gave me a deeper appreciation of network infrastructure, connectivity and physical security.
+### Computer Studies Tutor & Chess Coach — Manguo Secondary School & KYTC
 
-Computer Studies Tutor & Chess Coach | 
+Delivered computer studies and web development training, supported software and operating-system installation and maintenance, and provided technical guidance. Teaching also strengthened my ability to explain technical concepts clearly.
 
-Developed my communication, problem-solving and mentoring skills while teaching computer studies and web development. Helping others understand technical concepts has also strengthened my own understanding and ability to approach problems from different perspectives.
+## What I'm exploring
 
-## What I'm Exploring
-I'm continuously developing my technical skills through practical projects, independent research and hands-on experimentation. My current areas of interest include:
+- **Web application security:** learning about vulnerabilities and testing methods in controlled environments, including work with DVWA and XAMPP.
+- **Digital forensics:** developing an understanding of investigation workflows, evidence and analysis.
+- **Network security:** building on networking experience to understand monitoring, traffic and security controls.
+- **Security operations:** exploring security monitoring, log analysis and detection platforms, including Elastic Security and Wazuh.
+- **IT automation and development:** building practical applications and exploring ways to simplify support workflows.
 
-  - Cybersecurity & Ethical Hacking: Understanding vulnerabilities, security testing methodologies and defensive security practices.
+## Inside this portfolio
 
-  - Digital Forensics: Exploring incident investigation, evidence collection, data recovery and forensic analysis.
+You'll find project notes, practical labs and reflections on the challenges encountered during implementation. Some entries describe completed work; others document exploration or an approach that was limited by available resources. I want the distinction to remain clear because the process and lessons matter just as much as the outcome.
 
-  - Network Security: Understanding network infrastructure, monitoring, traffic analysis and security controls.
+## Let's connect
 
-  - Security Operations: Exploring security monitoring, threat detection, log analysis and incident response.
+I'm interested in connecting with IT professionals, cybersecurity practitioners, fellow learners and organisations working on technology projects or entry-level opportunities.
 
-  - IT Automation: Developing scripts and practical tools that simplify IT administration and eliminate repetitive tasks.
+- **Email:** [paulnduta52@gmail.com](mailto:paulnduta52@gmail.com)
+- **GitHub:** [github.com/paulnduta](https://github.com/paulnduta)
 
-## Inside My Technical Lab
-This portfolio is more than a collection of projects. It's a record of my learning, experimentation and technical growth.
-
-Here, I document the things I build, the challenges I encounter and the solutions I discover.
-
-You'll find:
-
-  - Technical Writeups: Step-by-step breakdowns of networking experiments, security research, vulnerability analysis, data recovery and digital forensics.
-
-  - Projects & Case Studies: Practical demonstrations of my work, including my IT Helpdesk Ticketing System and Equipment Checkout App, with insights into the development process, technical decisions and lessons learned.
-
-  - Scripts & Automation: Small tools, scripts and workflows designed to make everyday IT operations more efficient.
-
-  - Cybersecurity Labs: Controlled experiments exploring vulnerabilities, security tools, attack techniques and defensive strategies.
-
-I believe that documenting the learning process is just as important as completing the project itself. It creates room for reflection, continuous improvement and knowledge sharing.
-
-## Let's Connect
-I'm always interested in connecting with IT professionals, cybersecurity enthusiasts, fellow learners and organisations working on interesting technology projects.
-
-Whether you'd like to discuss cybersecurity, collaborate on a project, share technical insights or explore potential opportunities, I'd be happy to connect.
-
-  - Email: paulnduta52@gmail.com
-
-  - GitHub: github.com/paulnduta
-
-Curious by nature. Hands-on by practice. Always learning.
-
-More projects, experiments and writeups coming soon.
-
-If you're working on something similar, want to compare notes, or just want to say hi, email me at [paulnduta52@gmail.com](mailto:paulnduta52@gmail.com) or find me on [GitHub](https://github.com/paulnduta).
+*Curious by nature. Hands-on by practice. Always learning.*

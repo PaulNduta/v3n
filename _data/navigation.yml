@@ -1,9 +1,11 @@
 main:
-  - title: "Writeups"
-    url: /writeups/
   - title: "Projects"
     url: /projects/
+  - title: "Writeups"
+    url: /writeups/
   - title: "About"
     url: /about/
   - title: "CV"
     url: /cv/
+  - title: "Contact"
+    url: /about/#contact
