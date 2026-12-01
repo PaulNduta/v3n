@@ -4,28 +4,35 @@ title: "CV"
 layout: single
 author_profile: true
 ---
-[Download my CV (PDF)](/assets/files/your-name-cv.pdf)
+
+[Download my CV (PDF)](/assets/files/paul-nduta-cv.pdf){: .btn .btn--primary}
+
 ## Experience
-**IT Support Attachee**, St Paul's University IT Support Department
-- Network Troubleshooting
-- Helpdesk Automation
-- Support & Administration Tasks
+
+### IT Support Attachee
+**St Paul's University, IT Support Department**
+
+- Network troubleshooting
+- Helpdesk automation
+- Support & administration tasks
 - Active Directory
 
-**Networking & Surveillance Tecnician**, CodeCloudLtd
-- Network Setup, Troubleshooting & Maintenance
-- Installation & Configuration of surveillance & Access Control systems
-- Support Tasks
-- Security Analysis
+### Networking & Surveillance Technician
+**CodeCloud Ltd**
 
-**Computer Studies Tutor & Chess Coach**, Manguo Secondary School & KYTC
-- Delivered Web Development and Computer Studies Training
-- Installation and Maintenance of Operating Systems and Software
-- User Support and Technical Guidance
+- Network setup, troubleshooting & maintenance
+- Installation & configuration of surveillance and access control systems
+- Support tasks
+- Security analysis
+
+### Computer Studies Tutor & Chess Coach
+**Manguo Secondary School & KYTC**
+
+- Delivered web development and computer studies training
+- Installation and maintenance of operating systems and software
+- User support and technical guidance
+
 ## Education
-1. Cyber Security & Forensics,
-   Zetech University,
-   2027.
-2. CCNA I,II & III,
-   CISCO Netacad.
-   
+
+- **Cyber Security & Forensics**, Zetech University &mdash; 2027
+- **CCNA I, II & III**, Cisco Networking Academy
