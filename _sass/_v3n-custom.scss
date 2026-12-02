@@ -28,7 +28,11 @@ body {
 
 // ── Headings ──
 h1, h2, h3, h4, h5, h6,
-.page__title, .archive__item-title { font-family: $monospace; letter-spacing: -0.01em; }
+.page__title, .archive__item-title {
+  font-family: $sans-serif;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+}
 
 .page__content h2 {
   border-bottom: 1px solid $border-color;
@@ -47,7 +51,7 @@ h1, h2, h3, h4, h5, h6,
   top: 0;
   z-index: 20;
 }
-.masthead__inner-wrap { font-family: $monospace; }
+.masthead__inner-wrap { font-family: $sans-serif; }
 .site-title {
   font-weight: 700;
   color: #fff;
@@ -64,7 +68,11 @@ h1, h2, h3, h4, h5, h6,
   padding: 3px;
   box-shadow: 0 0 28px rgba($accent, 0.22);
 }
-.author__name { font-family: $monospace; font-size: 1.05rem; }
+.author__name {
+  font-family: $sans-serif;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
 .author__bio { color: $muted-text-color; font-size: 0.8rem; }
 .author__urls-wrapper .btn { font-family: $monospace; }
 .author__urls a { color: $text-color; &:hover { color: $accent; } }
